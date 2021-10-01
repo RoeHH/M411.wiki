@@ -1,1 +1,2 @@
- * [Home](home)
+* [Home](home)
+* [Pointers](pointers) 
