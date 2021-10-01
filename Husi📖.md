@@ -1,2 +1,1 @@
-# Husi 📖
  * [Aufgabe 4,5,7,8](https://sluz.sharepoint.com/:b:/r/sites/BBZW/S-INF20aL/Unterricht/Berufskunde/BK2/M411%20(Kap)/02%20Skripte/INF%20M411%20B04%20Pointer%20und%20Arrays.pdf?csf=1&web=1&e=jkEkM0)
